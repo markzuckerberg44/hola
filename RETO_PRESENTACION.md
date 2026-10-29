@@ -11,6 +11,8 @@ El profesor entrega este frontend hecho en React. Tienes **5 minutos para revisa
 3. Al seleccionarla, debe navegar a una ruta nueva: **`/resumen`**.
 4. Crea esa página con un título, una frase breve y un enlace o botón para volver al documento principal.
 5. Revisa el cambio con Git, crea un commit y haz push.
+6. En Coolify, verifica que se despliegue el commit nuevo. Si el profesor dejó despliegue automático tras el push, observa los logs; si no, pulsa `Deploy`.
+7. Confirma que el deployment termine correctamente, que el contenedor esté healthy y que funcionen `/` y `/resumen/` en el dominio preparado.
 
 ## Revisión de 5 minutos
 
@@ -35,6 +37,8 @@ git push
 ```
 
 Este proyecto de práctica no está conectado a GitHub. `git push` necesitará un remoto autorizado. En la presentación, el profesor dijo que el repositorio estará configurado; confirma que esa copia tiene remoto y permisos antes de trabajar.
+
+Después del push, no asumas que Coolify despliega automáticamente. Comprueba los logs del recurso configurado y sigue el flujo que dejó el profesor.
 
 ## Iniciar el proyecto
 
