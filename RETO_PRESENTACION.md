@@ -36,7 +36,7 @@ git commit -m "Agrega ruta de resumen"
 git push
 ```
 
-Este proyecto de práctica no está conectado a GitHub. `git push` necesitará un remoto autorizado. En la presentación, el profesor dijo que el repositorio estará configurado; confirma que esa copia tiene remoto y permisos antes de trabajar.
+El proyecto está publicado en `https://github.com/markzuckerberg44/hola`. Si vas a subir cambios, confirma que `git remote -v` muestre el remoto correcto y que tu cuenta tenga permiso de escritura. Si solo vas a practicar localmente, puedes completar el reto sin hacer `push`.
 
 Después del push, no asumas que Coolify despliega automáticamente. Comprueba los logs del recurso configurado y sigue el flujo que dejó el profesor.
 
