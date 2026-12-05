@@ -20,6 +20,10 @@ jobs:
           name: frontend-dist
           path: dist/
 
-
+  revisar:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "todo bien papu"
 
       
