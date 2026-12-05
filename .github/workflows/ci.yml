@@ -24,6 +24,13 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - run: echo "todo bien papu"
+      - uses: actions/download-artifact@v8
+        with:
+          name: frontend-dist
+          path: dist/
+
+      - name: comprobar que existe index.html
+        run: test -f dist/index.html
+
 
       
